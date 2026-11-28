@@ -45,8 +45,9 @@
 
 | Project | |
 | --- | --- |
+| [DroidSentry](https://github.com/aziz-benihya/DroidSentry) | **Mobile Security Assessment Platform** — Android APK analysis (OWASP MASVS, MITRE ATT&CK Mobile), dynamic lab & bounded AI agent · Django · React · K8s |
 | [prompt-injection-lab](https://github.com/aziz-benihya/prompt-injection-lab) | **AI security** — attacking & defending an LLM agent against indirect prompt injection (3 defense layers, CLI, CI) |
-| [ThreatLens](https://github.com/aziz-benihya/ThreatLens) | Threat analysis |
+| [ThreatLens](https://github.com/aziz-benihya/ThreatLens) | **Cyber Threat Intelligence (CTI)** platform — correlates IoCs & TTPs (Python · AI/RAG · OSINT) |
 | [keycloak-iam-project](https://github.com/aziz-benihya/keycloak-iam-project) | Identity & Access Management with Keycloak |
 | [CyberResilience-SME-AI-Recommendation-System](https://github.com/aziz-benihya/CyberResilience-SME-AI-Recommendation-System) | AI recommendations for SME cyber resilience |
 | SOC Assistant (RAG + MITRE ATT&CK) | Team project — Red Teamer & Evaluator |
@@ -64,6 +65,9 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 </div>
 
