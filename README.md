@@ -40,7 +40,6 @@
 ![ISO 27001](https://img.shields.io/badge/ISO%2FIEC-27001%3A2022%20Associate-0B3D91?style=flat-square)
 
 </div>
-
 ## `$ ls projects/`
 
 | Project | |
@@ -50,7 +49,7 @@
 | [ThreatLens](https://github.com/aziz-benihya/ThreatLens) | **Cyber Threat Intelligence (CTI)** platform — correlates IoCs & TTPs (Python · AI/RAG · OSINT) |
 | [keycloak-iam-project](https://github.com/aziz-benihya/keycloak-iam-project) | Identity & Access Management with Keycloak |
 | [CyberResilience-SME-AI-Recommendation-System](https://github.com/aziz-benihya/CyberResilience-SME-AI-Recommendation-System) | AI recommendations for SME cyber resilience |
-| SOC Assistant (RAG + MITRE ATT&CK) | Team project — Red Teamer & Evaluator |
+| [SOC Assistant (RAG + MITRE ATT&CK)](https://github.com/nine11-tech/soc-rag-assistant) | Team project — Red Teamer & Evaluator |
 
 ## `$ ls tools/`
 
